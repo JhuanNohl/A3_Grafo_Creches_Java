@@ -1,0 +1,30 @@
+# Dados do grafo de creches da Avaliacao A3
+# Formato das conexoes: CrecheA;CrecheB;distancia
+
+CRECHES
+JoanaTimoteo
+AmaroCavalcante
+AnaReinaldo
+FranciscoPauloDeOliveira
+PedroFernandes
+HerculanoDeMelo
+JoaoGama
+PorfirioGabrielDosAnjos
+HiginoRoberto
+AntonioMartins
+JoseVicente
+
+CONEXOES
+JoanaTimoteo;AmaroCavalcante;2.9
+JoanaTimoteo;AnaReinaldo;5.7
+AmaroCavalcante;AnaReinaldo;5.7
+AnaReinaldo;JoaoGama;13.6
+FranciscoPauloDeOliveira;JoaoGama;14.7
+FranciscoPauloDeOliveira;PedroFernandes;3.6
+JoaoGama;PedroFernandes;11.4
+PedroFernandes;HerculanoDeMelo;14.5
+JoaoGama;PorfirioGabrielDosAnjos;7.6
+PorfirioGabrielDosAnjos;HiginoRoberto;1.5
+HiginoRoberto;AntonioMartins;10.4
+PorfirioGabrielDosAnjos;AntonioMartins;7.9
+AntonioMartins;JoseVicente;12.9
